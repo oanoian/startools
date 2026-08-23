@@ -1,0 +1,12 @@
+{
+  "rain": "900 SeedShop 3 9 2/1030 Forest 16 39 2/1700 Saloon 27 18 1/2130 SeedShop 3 9 2",
+  "Mon": "900 SeedShop 3 9 2/1030 Forest 16 39 2/a1600 Beach 30 34 2/1930 Saloon 27 18 1/2230 SeedShop 3 9 2",
+  "Thu": "900 SeedShop 3 9 2/1030 Forest 16 39 2/a1200 Mine 18 13 2/1630 Mountain 105 38 2/1900 Mountain 49 31 2/2130 SeedShop 3 9 2",
+  "Fri": "900 SeedShop 3 9 2/1030 Forest 16 39 2/1500 Forest 47 30 2/1830 Saloon 27 18 1/2300 SeedShop 3 9 2",
+  "Sat": "900 SeedShop 3 9 2/1000 Forest 14 40 2/1400 Forest 47 30 2/1800 Town 43 57 2/2130 SeedShop 3 9 2",
+  "Sun": "900 SeedShop 3 9 2/1100 Forest 16 39 2/1600 Forest 47 30 2/2100 SeedShop 3 9 2",
+  "spring": "900 SeedShop 3 9 2/1030 Forest 16 39 2/1430 Forest 47 30 2/1800 Saloon 27 18 1/2200 SeedShop 3 9 2",
+  "summer": "900 SeedShop 3 9 2/1030 Forest 16 39 2/1430 Forest 47 30 2/1800 Town 43 57 2/2200 SeedShop 3 9 2",
+  "fall": "900 SeedShop 3 9 2/1030 Forest 16 39 2/1430 Forest 47 30 2/1800 BusStop 22 5 2/2200 SeedShop 3 9 2",
+  "winter": "900 SeedShop 3 9 2/1030 Forest 16 39 2/1500 Forest 47 30 2/1830 Saloon 27 18 1/2200 SeedShop 3 9 2"
+}

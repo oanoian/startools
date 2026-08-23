@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Stardew Valley Character Create Software: Declarative UI Layout & Theme Definition
+-->
+<UILayout Theme="CrispWhite" Background="#f1f5f9" Surface="#ffffff" Border="#cbd5e1" Text="#0f172a" Accent="#2563eb">
+  <HeaderBar Height="52">
+    <Widget Type="Label" Text="Character Outfit:" Weight="Bold" />
+    <Widget Type="Combobox" Source="AvailableOutfits" Width="16" />
+    <Widget Type="Button" Action="LoadCustomPNG" Text="📂 Load Custom PNG..." />
+    <Widget Type="Label" Text="Sequence Preset:" Weight="Bold" />
+    <Widget Type="Combobox" Source="BuiltinSequences" Width="22" />
+    <Widget Type="Label" Text="Theme / Backdrop:" />
+    <Widget Type="Combobox" Source="TerrainThemes" Width="18" />
+  </HeaderBar>
+
+  <WorkspaceTabs Orientation="Horizontal">
+    <Tab Id="tab_simulator" Title="🎮 Movement Simulator">
+      <Section Name="SpatialViewport" Split="Dual">
+        <Viewport Target="CurrentOutfit" Overlay="GroundLine,HeadLine,CenterAxis,BoundingBox,Shadow" />
+        <Viewport Target="VanillaAbigailBaseline" />
+      </Section>
+      <Section Name="PlaybackBar">
+        <Controls>PlayPause,Prev,Next,SpeedSlider,ZoomSlider</Controls>
+      </Section>
+    </Tab>
+
+    <Tab Id="tab_timeline" Title="🎬 Timeline Editor">
+      <Section Name="SequenceControls">
+        <Controls>ApplySequence,SavePreset,DeletePreset,AddFrame,RemoveFrame,MoveLeft,MoveRight,Reverse,Clear</Controls>
+      </Section>
+      <Section Name="FilmstripCanvas" Scroll="Horizontal" />
+    </Tab>
+
+    <Tab Id="tab_matrix" Title="🎨 Frame Matrix &amp; Pixel Editor">
+      <Section Name="FullSheetMatrix" Layout="4x14" Scroll="Vertical" Interactive="SelectFrame" />
+      <Section Name="PixelArtEditor" Zoom="12x" Tools="Pencil,Eraser,Eyedropper,PaletteSwatches">
+        <Actions>SnapBaseline,AutoDefringe,ClearFrame,Undo,SaveSheet</Actions>
+      </Section>
+    </Tab>
+
+    <Tab Id="tab_portrait" Title="💬 Dialogue Studio">
+      <Section Name="DialogueBoxMockup" AspectRatio="600x240" WoodFrame="True" />
+      <Section Name="ExpressionPicker" Count="6" />
+    </Tab>
+
+    <Tab Id="tab_creator" Title="🌟 Character Creator (Plug &amp; Play)">
+      <SubTabs>
+        <SubTab Name="Identity" Fields="InternalID,DisplayName,Author,Gender,Age,Manners,Anxiety,Romance,Birthday,HomeSpawn" />
+        <SubTab Name="Schedules" Presets="Forest,Mine,Beach,Saloon" />
+        <SubTab Name="Dialogue" Fields="Intro,SeasonalLines,Rainy" />
+        <SubTab Name="Gifts" Fields="Loved,Liked,Disliked,Hated,SpeechQuotes" />
+      </SubTabs>
+      <Actions>1ClickDeployToModsFolder,ExportZipPackage</Actions>
+    </Tab>
+
+    <Tab Id="tab_linter" Title="🩺 Batch QA Linter">
+      <Section Name="HealthAudit" Metric="ZeroJitter,GroundAlignment,StepBob,Symmetry" />
+    </Tab>
+  </WorkspaceTabs>
+</UILayout>

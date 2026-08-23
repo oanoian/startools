@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "antigravity": {
+      "command": "node",
+      "args": ["C:\\Users\\lordr\\Downloads\\mods\\antigravity-mcp\\server.mjs"],
+      "env": {
+        "ANTIGRAVITY_WATCH_DIR": "C:\\Users\\lordr\\Downloads\\mods",
+        "ANTIGRAVITY_EXPECT_MODEL": "Gemini 3.7 Flash High"
+      }
+    }
+  }
+}

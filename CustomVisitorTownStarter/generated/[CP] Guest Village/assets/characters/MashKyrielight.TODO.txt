@@ -1,0 +1,3 @@
+﻿Place Mash Kyrielight's completed Stardew NPC sprite sheet here as MashKyrielight.png.
+
+Required native sprite format: 16x32 pixels per frame. Do not use an AI collage or an HD canvas directly. Keep the sheet transparent and use the normal Stardew frame layout.

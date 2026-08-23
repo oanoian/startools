@@ -1,0 +1,15 @@
+{
+  "Name": "Artoria Schedule Runtime",
+  "Author": "Codex",
+  "Version": "1.0.0",
+  "Description": "Initializes Artoria's schedule on existing saves and safely catches up after large debug-time jumps.",
+  "UniqueID": "Codex.ArtoriaRuntime",
+  "EntryDll": "ArtoriaRuntime.dll",
+  "MinimumApiVersion": "4.0.0",
+  "Dependencies": [
+    {
+      "UniqueID": "Codex.ArtoriaSourceTest",
+      "IsRequired": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+﻿{
+    "Village":  {
+                    "SourceMap":  "Forest",
+                    "OutputMap":  "assets/maps/GuestVillage.tmx",
+                    "LocationId":  "{{ModId}}_GuestVillage",
+                    "RequiredReturnWarp":  "10 23 Town 106 64"
+                },
+    "Homes":  [
+                  {
+                      "Character":  "Artoria",
+                      "NpcId":  "{{ModId}}_Artoria",
+                      "SourceMap":  "HaleyHouse",
+                      "OutputMap":  "assets/maps/Home_Artoria.tmx",
+                      "LocationId":  "{{ModId}}_Home_Artoria",
+                      "RequiredReturnWarp":  "8 15 {{ModId}}_GuestVillage 18 18",
+                      "RequiredVillageDoorWarp":  "18 18 {{ModId}}_Home_Artoria 8 15"
+                  },
+                  {
+                      "Character":  "Mash Kyrielight",
+                      "NpcId":  "{{ModId}}_MashKyrielight",
+                      "SourceMap":  "HaleyHouse",
+                      "OutputMap":  "assets/maps/Home_MashKyrielight.tmx",
+                      "LocationId":  "{{ModId}}_Home_MashKyrielight",
+                      "RequiredReturnWarp":  "8 15 {{ModId}}_GuestVillage 28 18",
+                      "RequiredVillageDoorWarp":  "28 18 {{ModId}}_Home_MashKyrielight 8 15"
+                  },
+                  {
+                      "Character":  "Eve",
+                      "NpcId":  "{{ModId}}_Eve",
+                      "SourceMap":  "HaleyHouse",
+                      "OutputMap":  "assets/maps/Home_Eve.tmx",
+                      "LocationId":  "{{ModId}}_Home_Eve",
+                      "RequiredReturnWarp":  "8 15 {{ModId}}_GuestVillage 38 18",
+                      "RequiredVillageDoorWarp":  "38 18 {{ModId}}_Home_Eve 8 15"
+                  }
+              ],
+    "ParentMapExtension":  {
+                               "SourceMap":  "Town",
+                               "OutputMap":  "assets/maps/TownGuestVillageEntrance.tmx",
+                               "ToArea":  {
+                                              "X":  96,
+                                              "Y":  56,
+                                              "Width":  20,
+                                              "Height":  16
+                                          },
+                               "Notes":  "Create only a 20x16 TMX overlay. It draws the visible Town-side entrance; the separate EditMap warp still creates the actual destination."
+                           }
+}
+

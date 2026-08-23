@@ -1,0 +1,816 @@
+{
+    "schemaVersion":  1,
+    "complete":  true,
+    "target":  "Characters/Abigail",
+    "contentPatcherFormat":  "2.9.0",
+    "sampling":  {
+                     "selected":  "Center",
+                     "centerEqualsTopLeft":  true,
+                     "exactUniformBlockSize":  32
+                 },
+    "source":  {
+                   "masterFile":  "shared/master_sheets/Abigail_Master_Sheet.png",
+                   "masterFileSha256":  "00cc4617af8211ac14c8ea948215806103b25e69584c8436ce830eb4f2250e04",
+                   "spriteArea":  {
+                                      "x":  0,
+                                      "y":  0,
+                                      "width":  64,
+                                      "height":  448
+                                  },
+                   "spriteAreaPixelSha256":  "0b44d3db831621edcf3bd39108a3ab504f81f3c67edf36a0135b58aec59a246e"
+               },
+    "output":  {
+                   "file":  "assets/Abigail.png",
+                   "width":  64,
+                   "height":  448,
+                   "fileSha256":  "12120c10f013522a6a48b2f59055c7e92f7d4744596e20753892350f8e6c9869",
+                   "pixelSha256":  "752fb13a27c8b0d948ad29ca05f8b6ad4c76493090db75ebb0013cf32a89ae6d",
+                   "recompositionPixelSha256":  "752fb13a27c8b0d948ad29ca05f8b6ad4c76493090db75ebb0013cf32a89ae6d"
+               },
+    "generatedFrames":  [
+                            {
+                                "frame":  0,
+                                "acceptedFile":  "accepted/abigail/frame_00.png",
+                                "acceptedFileSha256":  "30a8b9cdda01b2b38025e2a497c3cbbad39c853279386845904efd37b49b57eb",
+                                "acceptedPixelSha256":  "53da0eafd9b343134ff3037634330e7ffd599e4c20d92f7a91cdade98f491a2b",
+                                "logicalPixelSha256":  "d9f7635d97f5bde90751083aaf5a736a8a272efb7a361a8f2aa068e3dba58d3b",
+                                "recompositionPixelSha256":  "53da0eafd9b343134ff3037634330e7ffd599e4c20d92f7a91cdade98f491a2b",
+                                "placedPixelSha256":  "d9f7635d97f5bde90751083aaf5a736a8a272efb7a361a8f2aa068e3dba58d3b",
+                                "transparentLogicalPixels":  227,
+                                "nonTransparentLogicalPixels":  285,
+                                "fullyOpaqueLogicalPixels":  285,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  0,
+                                                    "y":  0,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  1,
+                                "acceptedFile":  "accepted/abigail/frame_01.png",
+                                "acceptedFileSha256":  "fb3b3db9bf213b642fb069c89b5cab6e7bdaf9a3803b2a608a02f045a41106ce",
+                                "acceptedPixelSha256":  "2314c9382985089da3cf0b85222952f6e2e49039003f9523858a72125e3d9d2b",
+                                "logicalPixelSha256":  "b2e9ff90a751b31098d3a5ae60fe05294ac8cf8b8e1bdb8769716c8e28ce0ace",
+                                "recompositionPixelSha256":  "2314c9382985089da3cf0b85222952f6e2e49039003f9523858a72125e3d9d2b",
+                                "placedPixelSha256":  "b2e9ff90a751b31098d3a5ae60fe05294ac8cf8b8e1bdb8769716c8e28ce0ace",
+                                "transparentLogicalPixels":  247,
+                                "nonTransparentLogicalPixels":  265,
+                                "fullyOpaqueLogicalPixels":  265,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  16,
+                                                    "y":  0,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  2,
+                                "acceptedFile":  "accepted/abigail/frame_02.png",
+                                "acceptedFileSha256":  "cfff3c5531ad91b613433ca8938687e06fd342dcb4e3b9b0a697660cb93947e6",
+                                "acceptedPixelSha256":  "082c7738890a77d2883a5ab629c2a4d9c7e098d2c08b527e6405e93b04a5afad",
+                                "logicalPixelSha256":  "29c2f7662ffd4d04daf6bb84ceb4a46f220601c2f8bf0192acddc77f448339db",
+                                "recompositionPixelSha256":  "082c7738890a77d2883a5ab629c2a4d9c7e098d2c08b527e6405e93b04a5afad",
+                                "placedPixelSha256":  "29c2f7662ffd4d04daf6bb84ceb4a46f220601c2f8bf0192acddc77f448339db",
+                                "transparentLogicalPixels":  227,
+                                "nonTransparentLogicalPixels":  285,
+                                "fullyOpaqueLogicalPixels":  285,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  32,
+                                                    "y":  0,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  3,
+                                "acceptedFile":  "accepted/abigail/frame_03.png",
+                                "acceptedFileSha256":  "4c84873474fc763a8a982c573c148354d1922fcea0cdd518fd9dbed4405f65e4",
+                                "acceptedPixelSha256":  "9a64f5a079e0538c9b47f3fadd6a58ce76f76db52bde8ea460a8a35ab362e330",
+                                "logicalPixelSha256":  "caf1c8e919617e8fa26fea6c8159b69aac0530ab41431b9a8978df251e4a467f",
+                                "recompositionPixelSha256":  "9a64f5a079e0538c9b47f3fadd6a58ce76f76db52bde8ea460a8a35ab362e330",
+                                "placedPixelSha256":  "caf1c8e919617e8fa26fea6c8159b69aac0530ab41431b9a8978df251e4a467f",
+                                "transparentLogicalPixels":  247,
+                                "nonTransparentLogicalPixels":  265,
+                                "fullyOpaqueLogicalPixels":  265,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  48,
+                                                    "y":  0,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  4,
+                                "acceptedFile":  "accepted/abigail/frame_04.png",
+                                "acceptedFileSha256":  "1dc6b51c38413f4a82dc2956a0a66899e0777b3641ce334253c2396d4489a2e1",
+                                "acceptedPixelSha256":  "f829d8cfc0c578ae6718ad646c642f7ab3e89487e0b88d52753c89bb4f7a511b",
+                                "logicalPixelSha256":  "bc93f8245f20a204b5d568165e3ee0198476de4c6131fc5055d0ae11d0f69e3b",
+                                "recompositionPixelSha256":  "f829d8cfc0c578ae6718ad646c642f7ab3e89487e0b88d52753c89bb4f7a511b",
+                                "placedPixelSha256":  "bc93f8245f20a204b5d568165e3ee0198476de4c6131fc5055d0ae11d0f69e3b",
+                                "transparentLogicalPixels":  268,
+                                "nonTransparentLogicalPixels":  244,
+                                "fullyOpaqueLogicalPixels":  244,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  0,
+                                                    "y":  32,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  5,
+                                "acceptedFile":  "accepted/abigail/frame_05.png",
+                                "acceptedFileSha256":  "c495cf86a796fee60b4d758026441b567532c74cae0391fcbd8503e21b16a43d",
+                                "acceptedPixelSha256":  "bbf382bea6bcdaf7bee1d8e6570c09a1607637f93ee534ed01153cd27f98ce27",
+                                "logicalPixelSha256":  "90095e0d2ec747c4fa99a94ec9792730368855ba61e58d4ba288a9370abf9c93",
+                                "recompositionPixelSha256":  "bbf382bea6bcdaf7bee1d8e6570c09a1607637f93ee534ed01153cd27f98ce27",
+                                "placedPixelSha256":  "90095e0d2ec747c4fa99a94ec9792730368855ba61e58d4ba288a9370abf9c93",
+                                "transparentLogicalPixels":  260,
+                                "nonTransparentLogicalPixels":  252,
+                                "fullyOpaqueLogicalPixels":  252,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  16,
+                                                    "y":  32,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  6,
+                                "acceptedFile":  "accepted/abigail/frame_06.png",
+                                "acceptedFileSha256":  "1dc6b51c38413f4a82dc2956a0a66899e0777b3641ce334253c2396d4489a2e1",
+                                "acceptedPixelSha256":  "f829d8cfc0c578ae6718ad646c642f7ab3e89487e0b88d52753c89bb4f7a511b",
+                                "logicalPixelSha256":  "bc93f8245f20a204b5d568165e3ee0198476de4c6131fc5055d0ae11d0f69e3b",
+                                "recompositionPixelSha256":  "f829d8cfc0c578ae6718ad646c642f7ab3e89487e0b88d52753c89bb4f7a511b",
+                                "placedPixelSha256":  "bc93f8245f20a204b5d568165e3ee0198476de4c6131fc5055d0ae11d0f69e3b",
+                                "transparentLogicalPixels":  268,
+                                "nonTransparentLogicalPixels":  244,
+                                "fullyOpaqueLogicalPixels":  244,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  32,
+                                                    "y":  32,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  7,
+                                "acceptedFile":  "accepted/abigail/frame_07.png",
+                                "acceptedFileSha256":  "b66f54aa42b01b0d1e6eecb05f71c3193ba4b612e109f6827b16a23175eb7c56",
+                                "acceptedPixelSha256":  "22f8317da2a35db544e8b6f5ff3595f41c48eee6528b3a3c98fa59aa5119c781",
+                                "logicalPixelSha256":  "8e1e9c0487166fa53ff59976af978fe036dfa25a1db5eee1378c389169503375",
+                                "recompositionPixelSha256":  "22f8317da2a35db544e8b6f5ff3595f41c48eee6528b3a3c98fa59aa5119c781",
+                                "placedPixelSha256":  "8e1e9c0487166fa53ff59976af978fe036dfa25a1db5eee1378c389169503375",
+                                "transparentLogicalPixels":  271,
+                                "nonTransparentLogicalPixels":  241,
+                                "fullyOpaqueLogicalPixels":  241,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  48,
+                                                    "y":  32,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  8,
+                                "acceptedFile":  "accepted/abigail/frame_08.png",
+                                "acceptedFileSha256":  "2d065a314785706ed44bdbe9864e2ee0947d77e830bc9abeae6d2faf3c5dafe2",
+                                "acceptedPixelSha256":  "738264e166a8ced048d275cb5ac359674fe95f96dff086e276a81bac7b6804da",
+                                "logicalPixelSha256":  "061b5c822e95a40a7c10f990ea984f6de1c72cd27f7f8f375bc4c77ca0cf4f7f",
+                                "recompositionPixelSha256":  "738264e166a8ced048d275cb5ac359674fe95f96dff086e276a81bac7b6804da",
+                                "placedPixelSha256":  "061b5c822e95a40a7c10f990ea984f6de1c72cd27f7f8f375bc4c77ca0cf4f7f",
+                                "transparentLogicalPixels":  256,
+                                "nonTransparentLogicalPixels":  256,
+                                "fullyOpaqueLogicalPixels":  256,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  0,
+                                                    "y":  64,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  9,
+                                "acceptedFile":  "accepted/abigail/frame_09.png",
+                                "acceptedFileSha256":  "eefb9655d4d35d48dfa887b6c8bfd2440b041d319daa7d202caa7d60afce09a4",
+                                "acceptedPixelSha256":  "a85616f4b79f8b4b2a54fa63a347e0392544abc98455d977d0fb273187491ed9",
+                                "logicalPixelSha256":  "af2d32e6c4952f88ff4ec3b696a7bd3be5da26f2712898b12d164b26c40fd7cd",
+                                "recompositionPixelSha256":  "a85616f4b79f8b4b2a54fa63a347e0392544abc98455d977d0fb273187491ed9",
+                                "placedPixelSha256":  "af2d32e6c4952f88ff4ec3b696a7bd3be5da26f2712898b12d164b26c40fd7cd",
+                                "transparentLogicalPixels":  263,
+                                "nonTransparentLogicalPixels":  249,
+                                "fullyOpaqueLogicalPixels":  249,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  16,
+                                                    "y":  64,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  10,
+                                "acceptedFile":  "accepted/abigail/frame_10.png",
+                                "acceptedFileSha256":  "37bacc4e01fa328e5451d1511c3f8ef66e6edb76f9b2adec5c12781f6138d99a",
+                                "acceptedPixelSha256":  "ab428d5011ec253c2dc3e3494fa1af1c4751db6f255b276a744e1c4e47773ab3",
+                                "logicalPixelSha256":  "ea43ae6f3f081013ca621665953bba058a161a71b66a0d7bd0888e73eb824aee",
+                                "recompositionPixelSha256":  "ab428d5011ec253c2dc3e3494fa1af1c4751db6f255b276a744e1c4e47773ab3",
+                                "placedPixelSha256":  "ea43ae6f3f081013ca621665953bba058a161a71b66a0d7bd0888e73eb824aee",
+                                "transparentLogicalPixels":  256,
+                                "nonTransparentLogicalPixels":  256,
+                                "fullyOpaqueLogicalPixels":  256,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  32,
+                                                    "y":  64,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  11,
+                                "acceptedFile":  "accepted/abigail/frame_11.png",
+                                "acceptedFileSha256":  "b82503b3e35734fbb799834dd44fd5cbe735b924ea006187d09f8489e93bd370",
+                                "acceptedPixelSha256":  "6bd641bd12cd8e89c22352830e18182bcf7d3258f1f268171a94efb49806cf58",
+                                "logicalPixelSha256":  "e4da01878380d032ae78f79e9181525743f12c57148e4169d4a8d52e6429964f",
+                                "recompositionPixelSha256":  "6bd641bd12cd8e89c22352830e18182bcf7d3258f1f268171a94efb49806cf58",
+                                "placedPixelSha256":  "e4da01878380d032ae78f79e9181525743f12c57148e4169d4a8d52e6429964f",
+                                "transparentLogicalPixels":  262,
+                                "nonTransparentLogicalPixels":  250,
+                                "fullyOpaqueLogicalPixels":  250,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  48,
+                                                    "y":  64,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  12,
+                                "acceptedFile":  "accepted/abigail/frame_12.png",
+                                "acceptedFileSha256":  "c9031aa39bff35737482cb86e0082d7bb88b66e7f1a9943c14a195275e5f268c",
+                                "acceptedPixelSha256":  "c09b1cdf68fe241ba3d3db5ea549930246fb836d999677d58786bf4e3780e37e",
+                                "logicalPixelSha256":  "2efde4bf52fa49d6185beed1299baa5b681a8ec585727661c352a6ee43b7f3f2",
+                                "recompositionPixelSha256":  "c09b1cdf68fe241ba3d3db5ea549930246fb836d999677d58786bf4e3780e37e",
+                                "placedPixelSha256":  "2efde4bf52fa49d6185beed1299baa5b681a8ec585727661c352a6ee43b7f3f2",
+                                "transparentLogicalPixels":  268,
+                                "nonTransparentLogicalPixels":  244,
+                                "fullyOpaqueLogicalPixels":  244,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  0,
+                                                    "y":  96,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  13,
+                                "acceptedFile":  "accepted/abigail/frame_13.png",
+                                "acceptedFileSha256":  "6f97354ee3e5b93318bfbd1d71e0fc163fdf247d35d7bb51b7b40e97f966ed01",
+                                "acceptedPixelSha256":  "8a9e29f2a156c6f57b7e76423c2dc9729d81805fd66d8ea9f18b6bebcd617381",
+                                "logicalPixelSha256":  "67d795523abca7f0327aaad9cff47043b8ceb86bf42e9e4be6689895aae49b38",
+                                "recompositionPixelSha256":  "8a9e29f2a156c6f57b7e76423c2dc9729d81805fd66d8ea9f18b6bebcd617381",
+                                "placedPixelSha256":  "67d795523abca7f0327aaad9cff47043b8ceb86bf42e9e4be6689895aae49b38",
+                                "transparentLogicalPixels":  271,
+                                "nonTransparentLogicalPixels":  241,
+                                "fullyOpaqueLogicalPixels":  241,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  16,
+                                                    "y":  96,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  14,
+                                "acceptedFile":  "accepted/abigail/frame_14.png",
+                                "acceptedFileSha256":  "c9031aa39bff35737482cb86e0082d7bb88b66e7f1a9943c14a195275e5f268c",
+                                "acceptedPixelSha256":  "c09b1cdf68fe241ba3d3db5ea549930246fb836d999677d58786bf4e3780e37e",
+                                "logicalPixelSha256":  "2efde4bf52fa49d6185beed1299baa5b681a8ec585727661c352a6ee43b7f3f2",
+                                "recompositionPixelSha256":  "c09b1cdf68fe241ba3d3db5ea549930246fb836d999677d58786bf4e3780e37e",
+                                "placedPixelSha256":  "2efde4bf52fa49d6185beed1299baa5b681a8ec585727661c352a6ee43b7f3f2",
+                                "transparentLogicalPixels":  268,
+                                "nonTransparentLogicalPixels":  244,
+                                "fullyOpaqueLogicalPixels":  244,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  32,
+                                                    "y":  96,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  15,
+                                "acceptedFile":  "accepted/abigail/frame_15.png",
+                                "acceptedFileSha256":  "060af8525889c0ab326a0ccfbb7b6e25d9b28b3bce78f57702419d921f99e9c0",
+                                "acceptedPixelSha256":  "6ebef70d699971db11cb3812f14846ee3feab737877d6d9c3378014b07b5c7f3",
+                                "logicalPixelSha256":  "1a9ad7f5db3b3e23f06961f368ce9b648e9b343ba42d0216d6c2e2881bb997dd",
+                                "recompositionPixelSha256":  "6ebef70d699971db11cb3812f14846ee3feab737877d6d9c3378014b07b5c7f3",
+                                "placedPixelSha256":  "1a9ad7f5db3b3e23f06961f368ce9b648e9b343ba42d0216d6c2e2881bb997dd",
+                                "transparentLogicalPixels":  260,
+                                "nonTransparentLogicalPixels":  252,
+                                "fullyOpaqueLogicalPixels":  252,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  48,
+                                                    "y":  96,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  16,
+                                "acceptedFile":  "accepted/abigail/frame_16.png",
+                                "acceptedFileSha256":  "ef68b4e39c9836eccc209404ce1ebd6aa068fcf9d51fc3fdea40e17fafa28c6a",
+                                "acceptedPixelSha256":  "17aa1cf7e0ec8229196db9bea76e0dd97e20165b6bfca9b0ea99ae86c1c95a1b",
+                                "logicalPixelSha256":  "09f20f5767add83113a0608d3433b537f192bf421c2f141bba4b60390931768a",
+                                "recompositionPixelSha256":  "17aa1cf7e0ec8229196db9bea76e0dd97e20165b6bfca9b0ea99ae86c1c95a1b",
+                                "placedPixelSha256":  "09f20f5767add83113a0608d3433b537f192bf421c2f141bba4b60390931768a",
+                                "transparentLogicalPixels":  224,
+                                "nonTransparentLogicalPixels":  288,
+                                "fullyOpaqueLogicalPixels":  288,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  0,
+                                                    "y":  128,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  17,
+                                "acceptedFile":  "accepted/abigail/frame_17.png",
+                                "acceptedFileSha256":  "d04eff28da2b07a5d7801671b27f1644c5d84ca275a7b7a3ecda5a549e920547",
+                                "acceptedPixelSha256":  "545f3f4bc27b460617a8669b640b2c91a4ce231f6ef026f0f923ba5bb29e286d",
+                                "logicalPixelSha256":  "014c0a7c0a977e2e8e30b82942163c111cab82f079eb7b3a4ae44420d4794451",
+                                "recompositionPixelSha256":  "545f3f4bc27b460617a8669b640b2c91a4ce231f6ef026f0f923ba5bb29e286d",
+                                "placedPixelSha256":  "014c0a7c0a977e2e8e30b82942163c111cab82f079eb7b3a4ae44420d4794451",
+                                "transparentLogicalPixels":  223,
+                                "nonTransparentLogicalPixels":  289,
+                                "fullyOpaqueLogicalPixels":  289,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  16,
+                                                    "y":  128,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  18,
+                                "acceptedFile":  "accepted/abigail/frame_18.png",
+                                "acceptedFileSha256":  "e7a2b575a8a7fd59fd613c2f4a03f54b218ac13fe2fe1ba48943536d742a35ea",
+                                "acceptedPixelSha256":  "b2f9d870a7229ed266dbdb18396b9e81a50dffce884251fa5cacce1dfb2d3a7c",
+                                "logicalPixelSha256":  "f17e91a0d6e41609b57141f929e3920a936ea472a436ea8f4f1932e76c14b1c6",
+                                "recompositionPixelSha256":  "b2f9d870a7229ed266dbdb18396b9e81a50dffce884251fa5cacce1dfb2d3a7c",
+                                "placedPixelSha256":  "f17e91a0d6e41609b57141f929e3920a936ea472a436ea8f4f1932e76c14b1c6",
+                                "transparentLogicalPixels":  219,
+                                "nonTransparentLogicalPixels":  293,
+                                "fullyOpaqueLogicalPixels":  293,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  32,
+                                                    "y":  128,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  19,
+                                "acceptedFile":  "accepted/abigail/frame_19.png",
+                                "acceptedFileSha256":  "f223f7fad5734c9c4c8b55e56ddd2dd952eb3772215bf7f403a8074333fc0174",
+                                "acceptedPixelSha256":  "27c208e672b4f92ac1a95158ad48205fac846f50d5a38ecf228b649735c894d4",
+                                "logicalPixelSha256":  "cbc88014512f223d3eb17846d2400b8a08dce33176feb7a6c78cc286ce9871fd",
+                                "recompositionPixelSha256":  "27c208e672b4f92ac1a95158ad48205fac846f50d5a38ecf228b649735c894d4",
+                                "placedPixelSha256":  "cbc88014512f223d3eb17846d2400b8a08dce33176feb7a6c78cc286ce9871fd",
+                                "transparentLogicalPixels":  225,
+                                "nonTransparentLogicalPixels":  287,
+                                "fullyOpaqueLogicalPixels":  287,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  48,
+                                                    "y":  128,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  20,
+                                "acceptedFile":  "accepted/abigail/frame_20.png",
+                                "acceptedFileSha256":  "a0046b5bc1e26f97e6a71d7cccf2f43fd9dadcfdef359c8636454da1932bb70d",
+                                "acceptedPixelSha256":  "7d4fda31b823d52d3f4e4b515d06b71e472fcc1668e2c9d5b47a2a1027479d62",
+                                "logicalPixelSha256":  "7b8f83eb1f6370ecad66b8e69006ea74b1ccce19bac209621c9615c3e78c062c",
+                                "recompositionPixelSha256":  "7d4fda31b823d52d3f4e4b515d06b71e472fcc1668e2c9d5b47a2a1027479d62",
+                                "placedPixelSha256":  "7b8f83eb1f6370ecad66b8e69006ea74b1ccce19bac209621c9615c3e78c062c",
+                                "transparentLogicalPixels":  259,
+                                "nonTransparentLogicalPixels":  253,
+                                "fullyOpaqueLogicalPixels":  253,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  0,
+                                                    "y":  160,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  21,
+                                "acceptedFile":  "accepted/abigail/frame_21.png",
+                                "acceptedFileSha256":  "73222825a78c7e280fb7504fb6afddb7ef3206bac618065daa4157e2825f271b",
+                                "acceptedPixelSha256":  "5db55e3481e3701f9df36fd224b2c41707be561c7fb0f19f750493b1c5bb34b2",
+                                "logicalPixelSha256":  "79bc61e1fd2574ad30183b8e85869cddd28f26de9476ee8a7c479710f14953ad",
+                                "recompositionPixelSha256":  "5db55e3481e3701f9df36fd224b2c41707be561c7fb0f19f750493b1c5bb34b2",
+                                "placedPixelSha256":  "79bc61e1fd2574ad30183b8e85869cddd28f26de9476ee8a7c479710f14953ad",
+                                "transparentLogicalPixels":  246,
+                                "nonTransparentLogicalPixels":  266,
+                                "fullyOpaqueLogicalPixels":  266,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  16,
+                                                    "y":  160,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  22,
+                                "acceptedFile":  "accepted/abigail/frame_22.png",
+                                "acceptedFileSha256":  "4a8372a497fb43fe0ec930f9ceddd7a12f82892b619367dabe50b90ba24b1658",
+                                "acceptedPixelSha256":  "17850a22a39c486ab725652737b665f533ef345f6cf737a43c6cec8cf1a6970a",
+                                "logicalPixelSha256":  "bc0420a0e86563a259cbcc2d893e210b8ca71514b8616ef22aca799670a5ea11",
+                                "recompositionPixelSha256":  "17850a22a39c486ab725652737b665f533ef345f6cf737a43c6cec8cf1a6970a",
+                                "placedPixelSha256":  "bc0420a0e86563a259cbcc2d893e210b8ca71514b8616ef22aca799670a5ea11",
+                                "transparentLogicalPixels":  247,
+                                "nonTransparentLogicalPixels":  265,
+                                "fullyOpaqueLogicalPixels":  265,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  32,
+                                                    "y":  160,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  23,
+                                "acceptedFile":  "accepted/abigail/frame_23.png",
+                                "acceptedFileSha256":  "6daac109d22ac2008bebe3e528c8dec10a13e108772db8e16df13daea083b7fa",
+                                "acceptedPixelSha256":  "c9507b97c6c8ac826f9536a8cf75d6b6a242d3d66329cf5442d7bb539aa60583",
+                                "logicalPixelSha256":  "a24461773ceee5f06c4536f866f469424af90e498d808ddee5d8bb720ef1c3fe",
+                                "recompositionPixelSha256":  "c9507b97c6c8ac826f9536a8cf75d6b6a242d3d66329cf5442d7bb539aa60583",
+                                "placedPixelSha256":  "a24461773ceee5f06c4536f866f469424af90e498d808ddee5d8bb720ef1c3fe",
+                                "transparentLogicalPixels":  227,
+                                "nonTransparentLogicalPixels":  285,
+                                "fullyOpaqueLogicalPixels":  285,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  48,
+                                                    "y":  160,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  24,
+                                "acceptedFile":  "accepted/abigail/frame_24.png",
+                                "acceptedFileSha256":  "9088612870e6c1e21ce02f812553b4c72a64abf0f8ad08b38f71b5fcd04417a5",
+                                "acceptedPixelSha256":  "f5f8db54a905735ee0af8b4e8e04db0e564901892673f65ba39db4170f2e58d7",
+                                "logicalPixelSha256":  "9a7255842748868178aa4cf3748e91523553864eb9515ee985113283fb8e7893",
+                                "recompositionPixelSha256":  "f5f8db54a905735ee0af8b4e8e04db0e564901892673f65ba39db4170f2e58d7",
+                                "placedPixelSha256":  "9a7255842748868178aa4cf3748e91523553864eb9515ee985113283fb8e7893",
+                                "transparentLogicalPixels":  261,
+                                "nonTransparentLogicalPixels":  251,
+                                "fullyOpaqueLogicalPixels":  251,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  0,
+                                                    "y":  192,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  25,
+                                "acceptedFile":  "accepted/abigail/frame_25.png",
+                                "acceptedFileSha256":  "a9fb6b914b2948517fce78c1c5fcf128bc200d470d1baa0c923e7f44b1e7867c",
+                                "acceptedPixelSha256":  "495c5b52d1fa95df48c05de4af8d21ae252c92f1f07ba115c5d47b5467931110",
+                                "logicalPixelSha256":  "be9d42fb28111ca7daf6d6e1cfff1db0280501894e2b2ad45e74b45fd776d51a",
+                                "recompositionPixelSha256":  "495c5b52d1fa95df48c05de4af8d21ae252c92f1f07ba115c5d47b5467931110",
+                                "placedPixelSha256":  "be9d42fb28111ca7daf6d6e1cfff1db0280501894e2b2ad45e74b45fd776d51a",
+                                "transparentLogicalPixels":  272,
+                                "nonTransparentLogicalPixels":  240,
+                                "fullyOpaqueLogicalPixels":  240,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  16,
+                                                    "y":  192,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  26,
+                                "acceptedFile":  "accepted/abigail/frame_26.png",
+                                "acceptedFileSha256":  "bf89ac0a65a3927aecf35d82cf7de2d26c3b1da491f54f8f86903701c951337b",
+                                "acceptedPixelSha256":  "676d67681ef62c51debd16ce4e2d2492714627bc9e29be6ec541fcf1b25b7a0c",
+                                "logicalPixelSha256":  "5f695b0f6547b62925ac40907f0c6e81da607157bec857e9dc2245918128b189",
+                                "recompositionPixelSha256":  "676d67681ef62c51debd16ce4e2d2492714627bc9e29be6ec541fcf1b25b7a0c",
+                                "placedPixelSha256":  "5f695b0f6547b62925ac40907f0c6e81da607157bec857e9dc2245918128b189",
+                                "transparentLogicalPixels":  256,
+                                "nonTransparentLogicalPixels":  256,
+                                "fullyOpaqueLogicalPixels":  256,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  32,
+                                                    "y":  192,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  27,
+                                "acceptedFile":  "accepted/abigail/frame_27.png",
+                                "acceptedFileSha256":  "1af5c3cf052edd376b34b9d8deab947e8351476e06c81a6ec683a9ce0b531412",
+                                "acceptedPixelSha256":  "88023b47a558ef17b74d70db27420ff4680acf43200d688be071a7a9ca69d4f4",
+                                "logicalPixelSha256":  "1e220b45dea180aaa507636010f7ebcf37df263965d59d5b1ef0e40d10c73dfa",
+                                "recompositionPixelSha256":  "88023b47a558ef17b74d70db27420ff4680acf43200d688be071a7a9ca69d4f4",
+                                "placedPixelSha256":  "1e220b45dea180aaa507636010f7ebcf37df263965d59d5b1ef0e40d10c73dfa",
+                                "transparentLogicalPixels":  262,
+                                "nonTransparentLogicalPixels":  250,
+                                "fullyOpaqueLogicalPixels":  250,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  48,
+                                                    "y":  192,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  28,
+                                "acceptedFile":  "accepted/abigail/frame_28.png",
+                                "acceptedFileSha256":  "a71098e76ce39a81a1c23374f817f4af22b8b85f0a60b9f85bc5532e9d463ee7",
+                                "acceptedPixelSha256":  "39ea0f45e2200554e02a14bba1aca86241d89000b607979ccdbf88568f36d084",
+                                "logicalPixelSha256":  "00840fcb6856411c23f8a25a4a873a60c3c006010ba36c243c9812fd80a6e696",
+                                "recompositionPixelSha256":  "39ea0f45e2200554e02a14bba1aca86241d89000b607979ccdbf88568f36d084",
+                                "placedPixelSha256":  "00840fcb6856411c23f8a25a4a873a60c3c006010ba36c243c9812fd80a6e696",
+                                "transparentLogicalPixels":  234,
+                                "nonTransparentLogicalPixels":  278,
+                                "fullyOpaqueLogicalPixels":  278,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  0,
+                                                    "y":  224,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  29,
+                                "acceptedFile":  "accepted/abigail/frame_29.png",
+                                "acceptedFileSha256":  "91a97460a7de528803649ecf05fe3d5de66e58ab42f21d7b123201ac3d803358",
+                                "acceptedPixelSha256":  "6bcf1a9ffcbb31280fbe3757e74cc5be4fa6970f79e46baa020f9661f74480c2",
+                                "logicalPixelSha256":  "2e4e8540e7bb5ed90f10a55046b712e6059644c8d1cdc269bb3136232a3c4075",
+                                "recompositionPixelSha256":  "6bcf1a9ffcbb31280fbe3757e74cc5be4fa6970f79e46baa020f9661f74480c2",
+                                "placedPixelSha256":  "2e4e8540e7bb5ed90f10a55046b712e6059644c8d1cdc269bb3136232a3c4075",
+                                "transparentLogicalPixels":  243,
+                                "nonTransparentLogicalPixels":  269,
+                                "fullyOpaqueLogicalPixels":  269,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  16,
+                                                    "y":  224,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  30,
+                                "acceptedFile":  "accepted/abigail/frame_30.png",
+                                "acceptedFileSha256":  "19d2698f8f9d51c931eea80602462bff19c07bb57a504abe9331d778dee7f8de",
+                                "acceptedPixelSha256":  "6ab7fc1ca4e0e231570cdff3d921539b53986fd297d073a8830db0b3d9863c99",
+                                "logicalPixelSha256":  "0528b758bed2b73775bce30b4c5f8363ad22343708f92de568e0895339f4bbff",
+                                "recompositionPixelSha256":  "6ab7fc1ca4e0e231570cdff3d921539b53986fd297d073a8830db0b3d9863c99",
+                                "placedPixelSha256":  "0528b758bed2b73775bce30b4c5f8363ad22343708f92de568e0895339f4bbff",
+                                "transparentLogicalPixels":  243,
+                                "nonTransparentLogicalPixels":  269,
+                                "fullyOpaqueLogicalPixels":  269,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  32,
+                                                    "y":  224,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  31,
+                                "acceptedFile":  "accepted/abigail/frame_31.png",
+                                "acceptedFileSha256":  "97f595d25bce37a4498acf168b4006b6e44a266d6d3437f57c1b4a0c85ef5f28",
+                                "acceptedPixelSha256":  "13eb24b433d098cd2a8d0fdc1292f98a8d8fb7e810ad7e434abe85b4c6362d9c",
+                                "logicalPixelSha256":  "f1a4203d0711f527cf185c94530dbc96eea19d828dd9df05682502cbf71e6179",
+                                "recompositionPixelSha256":  "13eb24b433d098cd2a8d0fdc1292f98a8d8fb7e810ad7e434abe85b4c6362d9c",
+                                "placedPixelSha256":  "f1a4203d0711f527cf185c94530dbc96eea19d828dd9df05682502cbf71e6179",
+                                "transparentLogicalPixels":  243,
+                                "nonTransparentLogicalPixels":  269,
+                                "fullyOpaqueLogicalPixels":  269,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  48,
+                                                    "y":  224,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  32,
+                                "acceptedFile":  "accepted/abigail/frame_32.png",
+                                "acceptedFileSha256":  "de6b60b896b0a0ffd61853c338a990ffd70a9757ecc866787857978f86a901f7",
+                                "acceptedPixelSha256":  "8ffbf6ed00c2f04e595f97d5a0ff007b5498307e0ce1f459a4a426b0adef4582",
+                                "logicalPixelSha256":  "5ec2e34504558a8bb89554093d65e60c47c7dc562bae44fd87adba2c7b7929e5",
+                                "recompositionPixelSha256":  "8ffbf6ed00c2f04e595f97d5a0ff007b5498307e0ce1f459a4a426b0adef4582",
+                                "placedPixelSha256":  "5ec2e34504558a8bb89554093d65e60c47c7dc562bae44fd87adba2c7b7929e5",
+                                "transparentLogicalPixels":  186,
+                                "nonTransparentLogicalPixels":  326,
+                                "fullyOpaqueLogicalPixels":  326,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  0,
+                                                    "y":  256,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  33,
+                                "acceptedFile":  "accepted/abigail/frame_33.png",
+                                "acceptedFileSha256":  "97e7276ed2c54e72a23f9229b035911901d915343ec0d73af185ed5b0eac011d",
+                                "acceptedPixelSha256":  "b8a1a6bc2641e57a1ff9bf9ac111abab3f80a74cff0d80fa9a7896935573b4e1",
+                                "logicalPixelSha256":  "6428e3fc69b2ef090113d2ece6337c5f7ff834d6bcafecc2bd0001f6cf20198e",
+                                "recompositionPixelSha256":  "b8a1a6bc2641e57a1ff9bf9ac111abab3f80a74cff0d80fa9a7896935573b4e1",
+                                "placedPixelSha256":  "6428e3fc69b2ef090113d2ece6337c5f7ff834d6bcafecc2bd0001f6cf20198e",
+                                "transparentLogicalPixels":  240,
+                                "nonTransparentLogicalPixels":  272,
+                                "fullyOpaqueLogicalPixels":  272,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  16,
+                                                    "y":  256,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  34,
+                                "acceptedFile":  "accepted/abigail/frame_34.png",
+                                "acceptedFileSha256":  "6e2ab978fc11895eb5eb52ea0462b2ef09eef92d1873d5dd41e52147d25804f4",
+                                "acceptedPixelSha256":  "3bd760fd5266a7dcb04a8c0b5296dcc7f8d3089ea0dbd515a9f054e8de4e1712",
+                                "logicalPixelSha256":  "53cc5466ef475460be51f7f138ca77109fe5375a7c3792219dea32766b69c336",
+                                "recompositionPixelSha256":  "3bd760fd5266a7dcb04a8c0b5296dcc7f8d3089ea0dbd515a9f054e8de4e1712",
+                                "placedPixelSha256":  "53cc5466ef475460be51f7f138ca77109fe5375a7c3792219dea32766b69c336",
+                                "transparentLogicalPixels":  235,
+                                "nonTransparentLogicalPixels":  277,
+                                "fullyOpaqueLogicalPixels":  277,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  32,
+                                                    "y":  256,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  35,
+                                "acceptedFile":  "accepted/abigail/frame_35.png",
+                                "acceptedFileSha256":  "181f5817cf4a8ed5d2877f5372934d1bdd8e1d7e28b684b15541654270cbc3a5",
+                                "acceptedPixelSha256":  "625225aa801780bd95c5b433238df12cd89e9b6f3175190562659008133448c6",
+                                "logicalPixelSha256":  "09bb317247a3ccff433159850df41dd232a8bff09d1b9d64520035b797b725ec",
+                                "recompositionPixelSha256":  "625225aa801780bd95c5b433238df12cd89e9b6f3175190562659008133448c6",
+                                "placedPixelSha256":  "09bb317247a3ccff433159850df41dd232a8bff09d1b9d64520035b797b725ec",
+                                "transparentLogicalPixels":  235,
+                                "nonTransparentLogicalPixels":  277,
+                                "fullyOpaqueLogicalPixels":  277,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  48,
+                                                    "y":  256,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  36,
+                                "acceptedFile":  "accepted/abigail/frame_36.png",
+                                "acceptedFileSha256":  "141ddbba7c55cfa8ac1568a2ebf9b27cb9d6cf59e079141f96362617876d22fc",
+                                "acceptedPixelSha256":  "625ef6deb9a2a7f5bdbf97a4dcf7d298590a9a90b3b7ebeec9fa092c55f6a8c9",
+                                "logicalPixelSha256":  "8f195030bfb7a35cf3fc32f638dbdff4994d549bc8430caff80003758a0aaa51",
+                                "recompositionPixelSha256":  "625ef6deb9a2a7f5bdbf97a4dcf7d298590a9a90b3b7ebeec9fa092c55f6a8c9",
+                                "placedPixelSha256":  "8f195030bfb7a35cf3fc32f638dbdff4994d549bc8430caff80003758a0aaa51",
+                                "transparentLogicalPixels":  191,
+                                "nonTransparentLogicalPixels":  321,
+                                "fullyOpaqueLogicalPixels":  321,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  0,
+                                                    "y":  288,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  37,
+                                "acceptedFile":  "accepted/abigail/frame_37.png",
+                                "acceptedFileSha256":  "461f5c0b71e3efd2b345bdc1a5f954a3cc47092ca937b3fa31838d74c2a2d66f",
+                                "acceptedPixelSha256":  "fcb077f7caeae33b02b11ab0a34471e215c0dab54afca0a53ef4956ab39f88e5",
+                                "logicalPixelSha256":  "988b88e398dff80c4465acf9bfce312d7d02e3e7f937cf8d5fe35508b17d474f",
+                                "recompositionPixelSha256":  "fcb077f7caeae33b02b11ab0a34471e215c0dab54afca0a53ef4956ab39f88e5",
+                                "placedPixelSha256":  "988b88e398dff80c4465acf9bfce312d7d02e3e7f937cf8d5fe35508b17d474f",
+                                "transparentLogicalPixels":  241,
+                                "nonTransparentLogicalPixels":  271,
+                                "fullyOpaqueLogicalPixels":  271,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  16,
+                                                    "y":  288,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  38,
+                                "acceptedFile":  "accepted/abigail/frame_38.png",
+                                "acceptedFileSha256":  "204d951e6edd5d2ada843efcd90bb1fb4b34aa2d5b9966dd2f5f9a91cffb2e0f",
+                                "acceptedPixelSha256":  "3ac7a7b14daaa890df319894bc06d179db1e729fdcaae5983dd2d26155f2c456",
+                                "logicalPixelSha256":  "4fc48b90555b60e3c9dbbd216f4098e90148bddba92e9a6a99a421795bf6ec5e",
+                                "recompositionPixelSha256":  "3ac7a7b14daaa890df319894bc06d179db1e729fdcaae5983dd2d26155f2c456",
+                                "placedPixelSha256":  "4fc48b90555b60e3c9dbbd216f4098e90148bddba92e9a6a99a421795bf6ec5e",
+                                "transparentLogicalPixels":  238,
+                                "nonTransparentLogicalPixels":  274,
+                                "fullyOpaqueLogicalPixels":  274,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  32,
+                                                    "y":  288,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            },
+                            {
+                                "frame":  39,
+                                "acceptedFile":  "accepted/abigail/frame_39.png",
+                                "acceptedFileSha256":  "4c2ec9a00ee809ca5edb452076b2cc07d5bc74d6d96419b3e67ba2b15e225b55",
+                                "acceptedPixelSha256":  "855dbabc70c974abaa406d1482f5ea7d1093328c20fd8ca3f9ae7a76b40b27f2",
+                                "logicalPixelSha256":  "0a3a2b5eb9c3cf79738016d60ebca691039130bf40c0334839da091a4d9ecff4",
+                                "recompositionPixelSha256":  "855dbabc70c974abaa406d1482f5ea7d1093328c20fd8ca3f9ae7a76b40b27f2",
+                                "placedPixelSha256":  "0a3a2b5eb9c3cf79738016d60ebca691039130bf40c0334839da091a4d9ecff4",
+                                "transparentLogicalPixels":  259,
+                                "nonTransparentLogicalPixels":  253,
+                                "fullyOpaqueLogicalPixels":  253,
+                                "semiTransparentLogicalPixels":  0,
+                                "destination":  {
+                                                    "x":  48,
+                                                    "y":  288,
+                                                    "width":  16,
+                                                    "height":  32
+                                                }
+                            }
+                        ],
+    "preservedFrames":  {
+                            "first":  40,
+                            "last":  55,
+                            "pixelSha256":  "84fe2054d2f1d924a70541689dd6902e7209aca540226065a0b74ac7430871fe",
+                            "perFramePixelSha256":  [
+                                                        "7b3c2c5a15de560012d742217db7e61469e01c623cdf6ae18147f16670928e36",
+                                                        "07a20ae52168c5c32b58100879ffb7220f26af11ddad97f9d82724ec6864e1e1",
+                                                        "26db4076ec365d8de3ff9e64d5fe452b3a580486abd35855c54d3aa704bee7b3",
+                                                        "c841feb0d605973e5294b4c8383e0d84f969c7b4759896f27539d11d7f4db826",
+                                                        "8d3cbf4dab2b089f9f43a3778df1fa6622fa01432ffc3da7200f70a8cf85d04c",
+                                                        "d01965c3c4341c485816482e863fd4978dcdc4f716e5f3d5a13fb51fa36601da",
+                                                        "ecc92fa78b7173c93b46129ae6dd3d74aaee4db388aa7da74a584f6152a30f35",
+                                                        "0a91d2bceaa19674e2db3a5b515362af29b0f0e52710ae85c9d267e21adf857d",
+                                                        "4447cd012105de9d8fb68c0c2d316bc269a5177102770f60ed4667b21f7686ec",
+                                                        "b2908fd05d45eb60fe17e570f5c53e503bc7e1059f72a0c10ff1bab3dd2566ff",
+                                                        "b1e2fbaf5f55b9b1d6cfe22a306999e85d00c33c7d359fff7f85765b0d900bdc",
+                                                        "f5fc288c927894fffdf17f3b12a2c78155a7118d98f7ba0470a5fa342291131e",
+                                                        "19adca669470cbb46252a2076fa8bc3222df695902b47a0db26a8d18a2be47bb",
+                                                        "f52b3f8214aa54cda7b44eab8456c1b1eafc40882caf3f129c0baa3136c9cbe0",
+                                                        "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad",
+                                                        "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+                                                    ],
+                            "exactPixelMatch":  true
+                        }
+}

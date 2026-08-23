@@ -1,0 +1,13 @@
+{
+  "Name": "Abigail Redesign",
+  "Author": "lordr",
+  "Version": "0.1.0",
+  "Description": "A frame-validated visual replacement for Abigail's overworld character sprites.",
+  "UniqueID": "lordr.AbigailRedesign",
+  "MinimumApiVersion": "4.0.0",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher",
+    "MinimumVersion": "2.9.0"
+  },
+  "UpdateKeys": []
+}

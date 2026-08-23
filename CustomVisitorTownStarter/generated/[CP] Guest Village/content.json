@@ -1,0 +1,302 @@
+﻿{
+    "Format":  "2.9.0",
+    "ConfigSchema":  {
+                         "EnableGuestVillage":  {
+                                                    "AllowValues":  "true, false",
+                                                    "Default":  false
+                                                },
+                         "EnableTownEntranceOverlay":  {
+                                                           "AllowValues":  "true, false",
+                                                           "Default":  false
+                                                       }
+                     },
+    "Changes":  [
+                    {
+                        "Action":  "Load",
+                        "Target":  "Maps/{{ModId}}_GuestVillage",
+                        "FromFile":  "assets/maps/GuestVillage.tmx",
+                        "When":  {
+                                     "EnableGuestVillage":  "true"
+                                 }
+                    },
+                    {
+                        "Action":  "Load",
+                        "Target":  "Maps/{{ModId}}_Home_Artoria",
+                        "FromFile":  "assets/maps/Home_Artoria.tmx",
+                        "When":  {
+                                     "EnableGuestVillage":  "true"
+                                 }
+                    },
+                    {
+                        "Action":  "Load",
+                        "Target":  "Maps/{{ModId}}_Home_MashKyrielight",
+                        "FromFile":  "assets/maps/Home_MashKyrielight.tmx",
+                        "When":  {
+                                     "EnableGuestVillage":  "true"
+                                 }
+                    },
+                    {
+                        "Action":  "Load",
+                        "Target":  "Maps/{{ModId}}_Home_Eve",
+                        "FromFile":  "assets/maps/Home_Eve.tmx",
+                        "When":  {
+                                     "EnableGuestVillage":  "true"
+                                 }
+                    },
+                    {
+                        "Action":  "Load",
+                        "Target":  "Characters/{{ModId}}_Artoria",
+                        "FromFile":  "assets/characters/Artoria.png",
+                        "When":  {
+                                     "EnableGuestVillage":  "true"
+                                 }
+                    },
+                    {
+                        "Action":  "Load",
+                        "Target":  "Portraits/{{ModId}}_Artoria",
+                        "FromFile":  "assets/portraits/Artoria.png",
+                        "When":  {
+                                     "EnableGuestVillage":  "true"
+                                 }
+                    },
+                    {
+                        "Action":  "Load",
+                        "Target":  "Characters/{{ModId}}_MashKyrielight",
+                        "FromFile":  "assets/characters/MashKyrielight.png",
+                        "When":  {
+                                     "EnableGuestVillage":  "true"
+                                 }
+                    },
+                    {
+                        "Action":  "Load",
+                        "Target":  "Portraits/{{ModId}}_MashKyrielight",
+                        "FromFile":  "assets/portraits/MashKyrielight.png",
+                        "When":  {
+                                     "EnableGuestVillage":  "true"
+                                 }
+                    },
+                    {
+                        "Action":  "Load",
+                        "Target":  "Characters/{{ModId}}_Eve",
+                        "FromFile":  "assets/characters/Eve.png",
+                        "When":  {
+                                     "EnableGuestVillage":  "true"
+                                 }
+                    },
+                    {
+                        "Action":  "Load",
+                        "Target":  "Portraits/{{ModId}}_Eve",
+                        "FromFile":  "assets/portraits/Eve.png",
+                        "When":  {
+                                     "EnableGuestVillage":  "true"
+                                 }
+                    },
+                    {
+                        "Action":  "EditData",
+                        "Target":  "Data/Locations",
+                        "Entries":  {
+                                        "{{ModId}}_GuestVillage":  {
+                                                                       "DisplayName":  "Guest Village",
+                                                                       "DefaultArrivalTile":  {
+                                                                                                  "X":  10,
+                                                                                                  "Y":  22
+                                                                                              },
+                                                                       "CreateOnLoad":  {
+                                                                                            "MapPath":  "Maps/{{ModId}}_GuestVillage",
+                                                                                            "Type":  "StardewValley.GameLocation"
+                                                                                        },
+                                                                       "CanPlantHere":  false,
+                                                                       "CanHaveGreenRainSpawns":  false
+                                                                   },
+                                        "{{ModId}}_Home_Artoria":  {
+                                                                       "DisplayName":  "Artoria\u0027s Residence",
+                                                                       "DefaultArrivalTile":  {
+                                                                                                  "X":  8,
+                                                                                                  "Y":  15
+                                                                                              },
+                                                                       "CreateOnLoad":  {
+                                                                                            "MapPath":  "Maps/{{ModId}}_Home_Artoria",
+                                                                                            "Type":  "StardewValley.Locations.DecoratableLocation"
+                                                                                        },
+                                                                       "CanPlantHere":  false,
+                                                                       "CanHaveGreenRainSpawns":  false
+                                                                   },
+                                        "{{ModId}}_Home_MashKyrielight":  {
+                                                                              "DisplayName":  "Mash\u0027s Residence",
+                                                                              "DefaultArrivalTile":  {
+                                                                                                         "X":  8,
+                                                                                                         "Y":  15
+                                                                                                     },
+                                                                              "CreateOnLoad":  {
+                                                                                                   "MapPath":  "Maps/{{ModId}}_Home_MashKyrielight",
+                                                                                                   "Type":  "StardewValley.Locations.DecoratableLocation"
+                                                                                               },
+                                                                              "CanPlantHere":  false,
+                                                                              "CanHaveGreenRainSpawns":  false
+                                                                          },
+                                        "{{ModId}}_Home_Eve":  {
+                                                                   "DisplayName":  "Eve\u0027s Residence",
+                                                                   "DefaultArrivalTile":  {
+                                                                                              "X":  8,
+                                                                                              "Y":  15
+                                                                                          },
+                                                                   "CreateOnLoad":  {
+                                                                                        "MapPath":  "Maps/{{ModId}}_Home_Eve",
+                                                                                        "Type":  "StardewValley.Locations.DecoratableLocation"
+                                                                                    },
+                                                                   "CanPlantHere":  false,
+                                                                   "CanHaveGreenRainSpawns":  false
+                                                               }
+                                    },
+                        "When":  {
+                                     "EnableGuestVillage":  "true"
+                                 }
+                    },
+                    {
+                        "Action":  "EditData",
+                        "Target":  "Data/Characters",
+                        "Entries":  {
+                                        "{{ModId}}_Artoria":  {
+                                                                  "DisplayName":  "Artoria",
+                                                                  "Gender":  "Female",
+                                                                  "Age":  "Adult",
+                                                                  "Manner":  "Polite",
+                                                                  "SocialAnxiety":  "Neutral",
+                                                                  "Optimism":  "Positive",
+                                                                  "BirthSeason":  "spring",
+                                                                  "BirthDay":  1,
+                                                                  "HomeRegion":  "Town",
+                                                                  "CanSocialize":  true,
+                                                                  "CanBeRomanced":  false,
+                                                                  "CanReceiveGifts":  false,
+                                                                  "CanGreetNearbyCharacters":  true,
+                                                                  "CanVisitIsland":  false,
+                                                                  "Calendar":  "AlwaysShown",
+                                                                  "SocialTab":  "UnknownUntilMet",
+                                                                  "IntroductionsQuest":  true,
+                                                                  "ItemDeliveryQuests":  false,
+                                                                  "PerfectionScore":  false,
+                                                                  "Home":  [
+                                                                               {
+                                                                                   "Id":  "Home",
+                                                                                   "Location":  "{{ModId}}_Home_Artoria",
+                                                                                   "Tile":  {
+                                                                                                "X":  8,
+                                                                                                "Y":  8
+                                                                                            },
+                                                                                   "Direction":  "down"
+                                                                               }
+                                                                           ],
+                                                                  "TextureName":  "{{ModId}}_Artoria",
+                                                                  "Size":  {
+                                                                               "X":  16,
+                                                                               "Y":  32
+                                                                           }
+                                                              },
+                                        "{{ModId}}_MashKyrielight":  {
+                                                                         "DisplayName":  "Mash Kyrielight",
+                                                                         "Gender":  "Female",
+                                                                         "Age":  "Adult",
+                                                                         "Manner":  "Polite",
+                                                                         "SocialAnxiety":  "Neutral",
+                                                                         "Optimism":  "Positive",
+                                                                         "BirthSeason":  "summer",
+                                                                         "BirthDay":  8,
+                                                                         "HomeRegion":  "Town",
+                                                                         "CanSocialize":  true,
+                                                                         "CanBeRomanced":  false,
+                                                                         "CanReceiveGifts":  false,
+                                                                         "CanGreetNearbyCharacters":  true,
+                                                                         "CanVisitIsland":  false,
+                                                                         "Calendar":  "AlwaysShown",
+                                                                         "SocialTab":  "UnknownUntilMet",
+                                                                         "IntroductionsQuest":  true,
+                                                                         "ItemDeliveryQuests":  false,
+                                                                         "PerfectionScore":  false,
+                                                                         "Home":  [
+                                                                                      {
+                                                                                          "Id":  "Home",
+                                                                                          "Location":  "{{ModId}}_Home_MashKyrielight",
+                                                                                          "Tile":  {
+                                                                                                       "X":  8,
+                                                                                                       "Y":  8
+                                                                                                   },
+                                                                                          "Direction":  "down"
+                                                                                      }
+                                                                                  ],
+                                                                         "TextureName":  "{{ModId}}_MashKyrielight",
+                                                                         "Size":  {
+                                                                                      "X":  16,
+                                                                                      "Y":  32
+                                                                                  }
+                                                                     },
+                                        "{{ModId}}_Eve":  {
+                                                              "DisplayName":  "Eve",
+                                                              "Gender":  "Female",
+                                                              "Age":  "Adult",
+                                                              "Manner":  "Polite",
+                                                              "SocialAnxiety":  "Neutral",
+                                                              "Optimism":  "Positive",
+                                                              "BirthSeason":  "fall",
+                                                              "BirthDay":  15,
+                                                              "HomeRegion":  "Town",
+                                                              "CanSocialize":  true,
+                                                              "CanBeRomanced":  false,
+                                                              "CanReceiveGifts":  false,
+                                                              "CanGreetNearbyCharacters":  true,
+                                                              "CanVisitIsland":  false,
+                                                              "Calendar":  "AlwaysShown",
+                                                              "SocialTab":  "UnknownUntilMet",
+                                                              "IntroductionsQuest":  true,
+                                                              "ItemDeliveryQuests":  false,
+                                                              "PerfectionScore":  false,
+                                                              "Home":  [
+                                                                           {
+                                                                               "Id":  "Home",
+                                                                               "Location":  "{{ModId}}_Home_Eve",
+                                                                               "Tile":  {
+                                                                                            "X":  8,
+                                                                                            "Y":  8
+                                                                                        },
+                                                                               "Direction":  "down"
+                                                                           }
+                                                                       ],
+                                                              "TextureName":  "{{ModId}}_Eve",
+                                                              "Size":  {
+                                                                           "X":  16,
+                                                                           "Y":  32
+                                                                       }
+                                                          }
+                                    },
+                        "When":  {
+                                     "EnableGuestVillage":  "true"
+                                 }
+                    },
+                    {
+                        "Action":  "EditMap",
+                        "Target":  "Maps/Town",
+                        "AddWarps":  [
+                                         "106 64 {{ModId}}_GuestVillage 10 22"
+                                     ],
+                        "When":  {
+                                     "EnableGuestVillage":  "true"
+                                 }
+                    },
+                    {
+                        "Action":  "EditMap",
+                        "Target":  "Maps/Town",
+                        "FromFile":  "assets/maps/TownGuestVillageEntrance.tmx",
+                        "ToArea":  {
+                                       "X":  96,
+                                       "Y":  56,
+                                       "Width":  20,
+                                       "Height":  16
+                                   },
+                        "When":  {
+                                     "EnableGuestVillage":  "true",
+                                     "EnableTownEntranceOverlay":  "true"
+                                 }
+                    }
+                ]
+}
+

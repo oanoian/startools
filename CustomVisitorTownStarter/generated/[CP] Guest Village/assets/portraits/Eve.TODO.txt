@@ -1,0 +1,3 @@
+﻿Place Eve's completed portrait sheet here as Eve.png.
+
+Use a native Stardew portrait sheet with transparency where needed. This starter does not invent or ship character art.

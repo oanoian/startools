@@ -1,0 +1,28 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.spec
+
+# PyInstaller temporary build directories
+build/
+dist/
+
+# Third-party downloads & tool dumps
+downloads/
+archive/
+basis of the art/
+_reference/
+
+# C# / .NET build outputs
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# System / logs
+gemini-queue/
+*.log
+.DS_Store
+Thumbs.db

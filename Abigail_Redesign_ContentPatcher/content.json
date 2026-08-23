@@ -1,0 +1,10 @@
+{
+  "Format": "2.9.0",
+  "Changes": [
+    {
+      "Action": "Load",
+      "Target": "Characters/Abigail",
+      "FromFile": "assets/Abigail.png"
+    }
+  ]
+}

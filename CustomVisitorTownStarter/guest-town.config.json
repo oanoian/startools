@@ -1,0 +1,65 @@
+{
+  "PackName": "Guest Village",
+  "Author": "lordr",
+  "UniqueId": "lordr.GuestVillage",
+  "Version": "0.1.0",
+  "Description": "Adds a connected visitor village and configurable custom NPC homes.",
+  "ParentLocation": "Town",
+  "ParentEntranceTile": { "X": 106, "Y": 64 },
+  "ParentMapExtension": {
+    "Slug": "TownGuestVillageEntrance",
+    "BaseMap": "Town",
+    "ToArea": { "X": 96, "Y": 56, "Width": 20, "Height": 16 }
+  },
+  "Village": {
+    "Slug": "GuestVillage",
+    "DisplayName": "Guest Village",
+    "BaseMap": "Forest",
+    "DefaultArrivalTile": { "X": 10, "Y": 22 },
+    "ReturnTile": { "X": 10, "Y": 23 }
+  },
+  "Characters": [
+    {
+      "Name": "Artoria",
+      "Slug": "Artoria",
+      "Gender": "Female",
+      "Age": "Adult",
+      "BirthSeason": "spring",
+      "BirthDay": 1,
+      "HomeDisplayName": "Artoria's Residence",
+      "HomeBaseMap": "HaleyHouse",
+      "HomeTile": { "X": 8, "Y": 8 },
+      "HomeReturnTile": { "X": 8, "Y": 15 },
+      "VillageDoorTile": { "X": 18, "Y": 18 },
+      "Romanceable": false
+    },
+    {
+      "Name": "Mash Kyrielight",
+      "Slug": "MashKyrielight",
+      "Gender": "Female",
+      "Age": "Adult",
+      "BirthSeason": "summer",
+      "BirthDay": 8,
+      "HomeDisplayName": "Mash's Residence",
+      "HomeBaseMap": "HaleyHouse",
+      "HomeTile": { "X": 8, "Y": 8 },
+      "HomeReturnTile": { "X": 8, "Y": 15 },
+      "VillageDoorTile": { "X": 28, "Y": 18 },
+      "Romanceable": false
+    },
+    {
+      "Name": "Eve",
+      "Slug": "Eve",
+      "Gender": "Female",
+      "Age": "Adult",
+      "BirthSeason": "fall",
+      "BirthDay": 15,
+      "HomeDisplayName": "Eve's Residence",
+      "HomeBaseMap": "HaleyHouse",
+      "HomeTile": { "X": 8, "Y": 8 },
+      "HomeReturnTile": { "X": 8, "Y": 15 },
+      "VillageDoorTile": { "X": 38, "Y": 18 },
+      "Romanceable": false
+    }
+  ]
+}

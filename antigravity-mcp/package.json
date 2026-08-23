@@ -1,0 +1,15 @@
+{
+  "name": "antigravity-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server that drives the running Antigravity desktop app over the Chrome DevTools Protocol. UI automation - no Gemini API key involved.",
+  "bin": { "antigravity-mcp": "./server.mjs" },
+  "main": "./server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "status": "node test/smoke.mjs --status-only",
+    "smoke": "node test/smoke.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

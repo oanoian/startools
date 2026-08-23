@@ -1,0 +1,16 @@
+﻿{
+    "Name":  "Guest Village",
+    "Author":  "lordr",
+    "Version":  "0.1.0",
+    "Description":  "Adds a connected visitor village and configurable custom NPC homes.",
+    "UniqueID":  "lordr.GuestVillage",
+    "MinimumApiVersion":  "4.4.0",
+    "UpdateKeys":  [
+
+                   ],
+    "ContentPackFor":  {
+                           "UniqueID":  "Pathoschild.ContentPatcher",
+                           "MinimumVersion":  "2.9.0"
+                       }
+}
+

@@ -1,0 +1,11 @@
+{
+  "Name": "Artoria Pendragon NPC",
+  "Author": "Codex",
+  "Version": "2.3.0",
+  "Description": "Adds Artoria Pendragon as a standalone Stardew Valley NPC with seasonal outfits, portraits, dialogue, forest/beach/mine schedules, gift tastes, and heart events.",
+  "UniqueID": "Codex.ArtoriaSourceTest",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher",
+    "MinimumVersion": "2.9.0"
+  }
+}
