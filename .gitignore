@@ -1,28 +1,49 @@
-# Byte-compiled / cache files
+```
+# Python
 __pycache__/
-*.py[cod]
-*$py.class
-*.spec
-
-# PyInstaller temporary build directories
+*.pyc
+*.pyo
+*.pyd
+.Python
 build/
+develop-eggs/
 dist/
-
-# Third-party downloads & tool dumps
 downloads/
-archive/
-basis of the art/
-_reference/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# C# / .NET build outputs
-bin/
-obj/
-*.user
-*.suo
-.vs/
+# Virtual environments
+venv/
+ENV/
+env.bak/
+.venv/
 
-# System / logs
-gemini-queue/
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
 *.log
-.DS_Store
-Thumbs.db
+
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# Coverage
+.coverage
+htmlcov/
+.coverage.*
+coverage.xml
+```
