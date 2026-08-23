@@ -165,7 +165,15 @@ class CharacterProject:
     @classmethod
     def from_xml_file(cls, file_path: Path) -> CharacterProject:
         tree = ET.parse(file_path)
-        root = tree.getroot()
+        return cls._parse_element_tree(tree.getroot())
+
+    @classmethod
+    def from_xml_string(cls, xml_str: str) -> CharacterProject:
+        root = ET.fromstring(xml_str)
+        return cls._parse_element_tree(root)
+
+    @classmethod
+    def _parse_element_tree(cls, root: ET.Element) -> CharacterProject:
         proj = cls()
 
         id_elem = root.find("Identity")
